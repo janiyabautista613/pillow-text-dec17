@@ -1,8 +1,8 @@
 # Your Pillow Texts You at Midnight
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/c/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3-blue.svg)](https://www.python.org/)
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364.svg)](https://make.fun/competitions/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/janiyabautista613/pillow-text-dec17/rank.svg)](https://make.fun/competitions/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/janiyabautista613/pillow-text-dec17/reward.svg)](https://make.fun/competitions/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
 
 One short funny line: the 12 a.m. message from the thing you sleep on.
 
